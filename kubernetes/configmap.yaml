@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: user-login-config
+data:
+  MYSQL_HOST: "mysql-service"
+  MYSQL_DB: "user_login"
